@@ -1,0 +1,55 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.overlay-header {
+  pointer-events: auto;
+  padding: 24px 28px;
+}
+
+.overlay-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  letter-spacing: 0.03em;
+}
+
+.overlay-nav {
+  pointer-events: auto;
+  position: fixed;
+  z-index: 25;
+  left: 28px;
+  bottom: 28px;
+  display: flex;
+  gap: 10px;
+}
+
+.overlay-nav-item {
+  pointer-events: auto;
+  appearance: none;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-dim);
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.overlay-nav-item:hover {
+  color: var(--text);
+  border-color: var(--zone-color, var(--accent));
+}
+
+.overlay-nav-item.active {
+  color: var(--text);
+  background: var(--zone-color, var(--accent));
+  border-color: var(--zone-color, var(--accent));
+}
